@@ -1,0 +1,1 @@
+Build a Tiptap-based rich text editor with support for images, videos, PDFs, mentions, code blocks using react , typescript 
